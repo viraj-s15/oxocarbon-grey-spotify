@@ -46,8 +46,10 @@
   border-radius: var(--oxo-radius);
 }
 
-.main-view-container__scroll-node-child {
-  padding-bottom: var(--oxo-player-clearance);
+.main-view-container__scroll-node-child > main > :last-child::after {
+  content: "";
+  display: block;
+  height: var(--oxo-player-clearance);
 }
 
 [data-testid="now-playing-bar"] {
