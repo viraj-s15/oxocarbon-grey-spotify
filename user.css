@@ -110,6 +110,11 @@
   display: none !important;
 }
 
+.main-trackList-trackListRow:has(img[src*="equaliser"]),
+.main-trackList-trackListRow:has([data-encore-id="text"].encore-internal-color-text-bright-accent) {
+  background-color: rgba(var(--spice-rgb-button), 0.14);
+}
+
 .main-card-card {
   border-radius: var(--oxo-radius);
 }
