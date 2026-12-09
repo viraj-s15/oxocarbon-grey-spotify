@@ -1,0 +1,123 @@
+:root {
+  --oxo-hairline: rgba(255, 255, 255, 0.05);
+  --oxo-track: rgba(255, 255, 255, 0.08);
+  --oxo-glass-border: rgba(255, 255, 255, 0.1);
+  --oxo-radius: 8px;
+  --oxo-player-radius: 12px;
+  --oxo-player-width: 1000px;
+  --oxo-player-gap: 16px;
+  --oxo-player-gutter: 24px;
+  --oxo-player-clearance: 120px;
+  --oxo-progress-top: 4px;
+  --oxo-player-padding-top: 16px;
+  --oxo-progress-inset: 8px;
+}
+
+.main-entityHeader-backgroundColor,
+.main-home-homeHeader {
+  background: none !important;
+}
+
+.main-topBar-background,
+.main-actionBarBackground-background,
+.playlist-playlist-actionBarBackground-background,
+.main-trackList-trackListHeaderStuck {
+  background: var(--spice-main) !important;
+  border-bottom: 1px solid var(--oxo-hairline);
+}
+
+.main-topBar-overlay {
+  background: none !important;
+}
+
+.main-view-container [style*="--background-base"][style*="opacity"] {
+  background: var(--spice-main) !important;
+}
+
+.main-view-container [style*="--background-base"][style*="opacity"]::before,
+.main-view-container [style*="--background-base"][style*="opacity"]::after {
+  background: none !important;
+}
+
+#Desktop_LeftSidebar_Id,
+#main-view,
+#Desktop_PanelContainer_Id {
+  border: 1px solid var(--oxo-hairline);
+  border-radius: var(--oxo-radius);
+}
+
+.main-view-container__scroll-node-child {
+  padding-bottom: var(--oxo-player-clearance);
+}
+
+[data-testid="now-playing-bar"] {
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  bottom: var(--oxo-player-gap);
+  z-index: 100;
+  width: min(var(--oxo-player-width), calc(100% - 2 * var(--oxo-player-gutter)));
+  margin: 0 auto;
+  padding-top: var(--oxo-player-padding-top);
+  background-color: rgba(var(--spice-rgb-main-elevated), 0.72) !important;
+  backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid var(--oxo-glass-border);
+  border-radius: var(--oxo-player-radius);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.5),
+    0 12px 40px rgba(0, 0, 0, 0.6),
+    0 -4px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-testid="now-playing-bar"] > * {
+  background: transparent !important;
+}
+
+[data-testid="now-playing-bar"] *:has([data-testid="playback-progressbar"]) {
+  position: static !important;
+}
+
+[data-testid="now-playing-bar"] [data-testid="playback-progressbar"] {
+  position: absolute !important;
+  top: var(--oxo-progress-top);
+  left: var(--oxo-progress-inset);
+  right: var(--oxo-progress-inset);
+  width: auto !important;
+  max-width: none !important;
+}
+
+[data-testid="now-playing-bar"] [data-testid="progress-bar"] {
+  --progress-bar-height: 3px;
+}
+
+[data-testid="now-playing-bar"] [data-testid="playback-progressbar"]:hover [data-testid="progress-bar"] {
+  --progress-bar-height: 5px;
+}
+
+[data-testid="now-playing-bar"] [data-testid="progress-bar-background"] {
+  background-color: var(--oxo-track) !important;
+  border-radius: 999px;
+}
+
+.x-progressBar-fillColor {
+  background-color: var(--spice-button) !important;
+}
+
+[data-testid="playback-position"],
+[data-testid="playback-duration"] {
+  display: none !important;
+}
+
+.main-card-card {
+  border-radius: var(--oxo-radius);
+}
+
+::selection {
+  background-color: var(--spice-notification);
+  color: var(--spice-text);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--spice-highlight) !important;
+  border-radius: var(--oxo-radius);
+}

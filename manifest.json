@@ -1,0 +1,8 @@
+{
+  "name": "Oxocarbon Grey",
+  "description": "A flat graphene-grey Spotify theme with Oxocarbon accents.",
+  "preview": "preview.png",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini"
+}
